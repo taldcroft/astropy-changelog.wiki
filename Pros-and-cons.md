@@ -7,6 +7,9 @@ This wiki is for listing pros and cons of this concept (called `astropy-changelo
 ## Pros for astropy-changelog
 
 - Basic POC implementation is done.  Some process details need work, but similar process details would need work in other other new implementation (e.g. towncrier).
+- Easier for contributors to add a new change entry (compared to current system).  (I always find it difficult to find the right place in the file.)  
+- Easier for PR reviewers to check (compared to current).
+- Easier for astropy release manager (I think!).
 - Puts all astropy change information (including legacy) into a well-defined data structure that can be easily manipulated, searched, filtered, and reformatted into multiple output target formats.  Towncrier does not have this capability.
 - Supports multiple release versions, astropy subpackages, change types (Bug, New Feature, API change, Performance, etc), and PR numbers for each change.  Towncrier does not support this.
 - Potential for output formats beyond CHANGES.rst, e.g. an auto-updated web page with all changes.
