@@ -6,7 +6,7 @@ This wiki is for listing pros and cons of this concept (called `astropy-changelo
 
 ## Pros for astropy-changelog
 
-- Basic POC implementation is done.  Some process details need work, but similar process details would need work in other other new implementation (e.g. towncrier).
+- Basic proof of concept (POC) implementation is done.  Some process details need work, but similar process details would need work in other other new implementation (e.g. towncrier).
 - Easier for contributors to add a new change entry (compared to current system).  (I always find it difficult to find the right place in the file.)  
 - Easier for PR reviewers to check (compared to current).
 - Easier for astropy release manager (I think!).
