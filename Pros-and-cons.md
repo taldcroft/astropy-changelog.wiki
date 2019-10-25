@@ -1,7 +1,9 @@
 This wiki is for listing pros and cons of this concept (called `astropy-changelog` in this document) for managing the astropy changelog relative to other options, which include:
 
 - Current status quo
-- Towncrier
+- [Towncrier](https://github.com/hawkowl/towncrier). Used by Numpy (since [recently](https://github.com/numpy/numpy/pull/13908)).
+- [blurb](https://pypi.org/project/blurb/). Used by CPython.
+- [reno](https://docs.openstack.org/reno/latest/). From OpenStack.
 - [Others?]
 
 ## Pros for astropy-changelog
