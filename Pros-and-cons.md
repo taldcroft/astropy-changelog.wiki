@@ -22,3 +22,5 @@ This wiki is for listing pros and cons of this concept (called `astropy-changelo
 - New and different, requires contributors to learn a new system.
 - Process for avoiding merge conflicts (adding entry to a pseudo-random place in the file chosen by PR developer) is a little hacky, but likely to succeed *most* of the time.
 - The YAML itself is not human-friendly (since it is not ordered) and requires other tools and process to make it easy to see changes.
+- Does not re-use tools in the wider ecosystem, excluding potential sources of support
+- Requires us to maintain this changelog tool
